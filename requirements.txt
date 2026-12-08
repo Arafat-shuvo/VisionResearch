@@ -1,0 +1,14 @@
+numpy>=1.26
+matplotlib>=3.8
+opencv-python>=4.9
+Pillow>=10.0
+scipy>=1.12
+scikit-image>=0.22
+scikit-learn>=1.4
+pandas>=2.2
+PyYAML>=6.0
+tqdm>=4.66
+jupyter>=1.0
+pytest>=8.0
+# Install PyTorch separately for your CPU/CUDA platform:
+# https://pytorch.org/get-started/locally/
