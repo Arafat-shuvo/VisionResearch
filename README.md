@@ -1,248 +1,317 @@
 # VisionResearch
+### A Practical Computer Vision, Deep Learning & Medical AI Research Repository
 
-An open-source research and implementation laboratory for **Computer Vision**, **Deep Learning**, **Medical Image Analysis**, **Vision Transformers**, and reproducible AI experiments.
+<p align="center">
+  <strong>Learn • Implement • Experiment • Evaluate • Research</strong>
+</p>
 
-> Repository structure follows a 17-part learning and research roadmap, from Python and classical vision to modern foundation models and medical AI.
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Computer%20Vision-blue" alt="Computer Vision">
+  <img src="https://img.shields.io/badge/Deep%20Learning-PyTorch-orange" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Medical%20AI-Research-green" alt="Medical AI">
+  <img src="https://img.shields.io/badge/Sections-17-purple" alt="17 Sections">
+  <img src="https://img.shields.io/badge/License-MIT-lightgrey" alt="MIT License">
+</p>
 
-## Research scope
+**VisionResearch** is an educational and research-oriented repository for studying and implementing modern computer vision methods. It is organized as a 17-section roadmap, progressing from Python-based image processing and classical computer vision to deep learning, medical image analysis, foundation models, 3D vision, and complete research projects.
 
-- Image processing, OpenCV, and classical computer vision
-- Machine learning and deep neural networks for visual tasks
-- CNN architectures, object detection, and image segmentation
-- Vision Transformers and hybrid CNN-transformer models
-- Medical imaging: MRI, CT, X-ray, retinal imaging, and 3D analysis
-- Video understanding, tracking, 3D vision, and generative models
-- Self-supervised learning, foundation models, and reproducible experiments
+The goal is to maintain a structured collection of readable implementations, runnable demonstrations, experiment utilities, and project blueprints that can support both learning and research development.
 
-## Repository map
+---
 
-| Section | Focus |
-|---|---|
-| 01 | Python for Computer Vision |
-| 02 | Image Processing |
-| 03 | OpenCV |
-| 04 | Classical Computer Vision |
-| 05 | Machine Learning for CV |
-| 06 | Deep Learning for CV |
-| 07 | CNN Architectures |
-| 08 | Object Detection |
-| 09 | Image Segmentation |
-| 10 | Vision Transformers |
-| 11 | Medical Image Analysis |
-| 12 | Video Computer Vision |
-| 13 | 3D Computer Vision |
-| 14 | Generative Vision |
-| 15 | Self-Supervised and Foundation Models |
-| 16 | Research and Experiments |
-| 17 | Projects |
+## Table of Contents
 
-## Getting started
+- [Research Scope](#research-scope)
+- [Repository Roadmap](#repository-roadmap)
+- [Repository Structure](#repository-structure)
+- [Getting Started](#getting-started)
+- [Running the Examples](#running-the-examples)
+- [Dependencies](#dependencies)
+- [Research and Reproducibility](#research-and-reproducibility)
+- [Medical Imaging Guidelines](#medical-imaging-guidelines)
+- [Datasets and Pretrained Models](#datasets-and-pretrained-models)
+- [Current Implementation Status](#current-implementation-status)
+- [Contributing](#contributing)
+- [Disclaimer](#disclaimer)
+- [License](#license)
 
-Recommended environment: Python 3.10–3.12. Some packages (especially deep-learning frameworks) may not yet support every newest Python release.
+---
+
+## Research Scope
+
+VisionResearch covers the following areas:
+
+- **Image Processing:** image representation, color spaces, filtering, restoration, and morphology.
+- **Classical Computer Vision:** feature detection, feature description, matching, and traditional segmentation.
+- **Machine Learning for Vision:** feature engineering, dimensionality reduction, classification, and clustering.
+- **Deep Learning:** neural networks, optimization, regularization, transfer learning, and training pipelines.
+- **CNN Architectures:** LeNet, VGG, ResNet, DenseNet, and MobileNet concepts.
+- **Object Detection:** bounding boxes, anchors, IoU, detector architectures, and non-maximum suppression.
+- **Image Segmentation:** semantic segmentation, U-Net, augmentation, Dice, and IoU.
+- **Vision Transformers:** patch embeddings, self-attention, positional encoding, and ViT.
+- **Medical Image Analysis:** MRI/CT volume handling, normalization, preprocessing, and 3D metrics.
+- **Video Computer Vision:** video I/O, frame sampling, optical flow, and tracking.
+- **3D Computer Vision:** point clouds, voxelization, camera projection, and stereo depth.
+- **Generative Vision:** autoencoders, VAEs, GANs, and diffusion concepts.
+- **Self-Supervised Learning:** contrastive learning, masked image modeling, and visual embeddings.
+- **Research Engineering:** reproducibility, confidence intervals, ablation studies, and experiment logging.
+
+## Repository Roadmap
+
+| No. | Section | Main Topics |
+|:--:|---|---|
+| 01 | [Python for Computer Vision](01-python-for-computer-vision/) | NumPy, Matplotlib, image arrays, visualization |
+| 02 | [Image Processing](02-image-processing/) | Color spaces, filtering, edges, thresholding, morphology |
+| 03 | [OpenCV](03-opencv/) | Image/video I/O, calibration, features, optical flow |
+| 04 | [Classical Computer Vision](04-classical-computer-vision/) | Harris, SIFT, SURF, HOG, Haar cascades |
+| 05 | [Machine Learning for CV](05-machine-learning-for-cv/) | Features, PCA, classification, clustering, evaluation |
+| 06 | [Deep Learning for CV](06-deep-learning-for-cv/) | Backpropagation, MLP, training, regularization, transfer learning |
+| 07 | [CNN Architectures](07-cnn-architectures/) | LeNet, VGG, ResNet, DenseNet, MobileNet |
+| 08 | [Object Detection](08-object-detection/) | IoU, anchors, YOLO/SSD/Faster R-CNN concepts, NMS |
+| 09 | [Image Segmentation](09-image-segmentation/) | Dice/IoU, thresholding, watershed, U-Net, augmentation |
+| 10 | [Vision Transformers](10-vision-transformers/) | Patch embedding, attention, ViT, positional encoding |
+| 11 | [Medical Image Analysis](11-medical-image-analysis/) | MRI volumes, normalization, preprocessing, medical metrics |
+| 12 | [Video Computer Vision](12-video-computer-vision/) | Video I/O, frame sampling, optical flow, tracking |
+| 13 | [3D Computer Vision](13-3d-computer-vision/) | Point clouds, voxels, projection, stereo depth |
+| 14 | [Generative Vision](14-generative-vision/) | Autoencoders, VAE, GAN, diffusion |
+| 15 | [Self-Supervised & Foundation Models](15-self-supervised-and-foundation-models/) | Contrastive learning, masking, embeddings, pretrained backbones |
+| 16 | [Research & Experiments](16-research-and-experiments/) | Seeds, metric aggregation, bootstrap CI, ablations, logging |
+| 17 | [End-to-End Projects](17-projects/) | Classification, segmentation, detection, medical AI, tracking |
+
+## Repository Structure
+
+```text
+VisionResearch/
+├── 01-python-for-computer-vision/
+├── 02-image-processing/
+├── 03-opencv/
+├── 04-classical-computer-vision/
+├── 05-machine-learning-for-cv/
+├── 06-deep-learning-for-cv/
+├── 07-cnn-architectures/
+├── 08-object-detection/
+├── 09-image-segmentation/
+├── 10-vision-transformers/
+├── 11-medical-image-analysis/
+├── 12-video-computer-vision/
+├── 13-3d-computer-vision/
+├── 14-generative-vision/
+├── 15-self-supervised-and-foundation-models/
+├── 16-research-and-experiments/
+├── 17-projects/
+├── datasets/
+├── notebooks/
+├── pretrained-models/
+├── utilities/
+├── tests/
+├── docs/
+├── resources/
+├── README.md
+├── requirements.txt
+├── pyproject.toml
+├── .gitignore
+└── LICENSE
+```
+
+Individual topic folders contain explanatory README files and focused Python demonstrations. The exact contents vary by topic.
+
+---
+
+## Getting Started
+
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/Arafat-shuvo/VisionResearch.git
 cd VisionResearch
+```
 
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\\Scripts\\activate
+### 2. Create a virtual environment
 
+Python **3.10–3.12** is recommended for broad compatibility with scientific and deep-learning packages.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+On Windows PowerShell:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+### 3. Upgrade pip and install dependencies
+
+```bash
+python -m pip install --upgrade pip
 pip install -r requirements.txt
 pip install -e .
 ```
 
-For GPU-enabled PyTorch, install the build that matches your operating system and CUDA setup by following the [official PyTorch installation selector](https://pytorch.org/get-started/locally/).
+Some examples require optional packages or a compatible PyTorch/torchvision installation. Follow the instructions in the relevant section README.
 
-## Recommended structure inside each topic
+### 4. Install PyTorch
 
-As implementations are added, topic folders should contain as appropriate:
+For GPU acceleration, choose the PyTorch installation command that matches your operating system and CUDA environment:
 
-- `README.md` — concepts, mathematical intuition, references, and usage
-- `implementation.py` — focused implementation
-- `train.py`, `evaluate.py`, `inference.py` — reproducible experiment pipeline
-- `config.yaml` — experiment configuration
-- `notebooks/` — exploratory and educational notebooks
-- `results/` — plots and metrics (not large raw datasets or model weights)
+- [Official PyTorch installation selector](https://pytorch.org/get-started/locally/)
 
-## Research standards
-
-Experiments should document dataset versions, preprocessing, train/validation/test splits, random seeds, hardware, package versions, hyperparameters, and evaluation metrics. Avoid data leakage and use patient-independent splits for medical datasets whenever applicable.
-
-Common metrics include accuracy, precision, recall, macro-F1, ROC-AUC, Dice, IoU, mAP, parameter count, FLOPs, and inference latency. Select metrics appropriate to the task and report limitations.
-
-## Data and model weights
-
-Datasets and large pretrained weights are intentionally not committed. Follow each dataset's license and access requirements. Store local data outside version control; use Git LFS or a model/data hosting service only when appropriate.
-
-## Disclaimer
-
-Medical-imaging code in this repository is for research and educational purposes only. It is not a clinically validated medical device and must not be used to make patient-care decisions.
-
-## Contributing
-
-Issues, reproducible bug reports, literature notes, benchmarks, and well-documented implementations are welcome. Include citations for methods reproduced from papers and clearly distinguish reproduced results from original experiments.
-
-## Sections 01–04: runnable foundations
-
-The first four sections include concept notes and runnable examples. Synthetic demonstrations require no external data; scripts marked with an image/video argument require your own input file.
+Verify the installation:
 
 ```bash
-# Install the core dependencies
-pip install -r requirements.txt
+python -c "import torch; print('PyTorch:', torch.__version__); print('CUDA available:', torch.cuda.is_available())"
+```
 
-# Section 01 — Python, NumPy and visualization
+---
+
+## Running the Examples
+
+Run commands from the repository root. Most examples use synthetic data, so you can explore the concepts without downloading a dataset.
+
+### Sections 01–04: Foundations and Classical CV
+
+```bash
 python 01-python-for-computer-vision/numpy/demo.py
 python 01-python-for-computer-vision/matplotlib/demo.py
-python 01-python-for-computer-vision/image-visualization/demo.py
-
-# Section 02 — image processing
-python 02-image-processing/color-spaces/demo.py
 python 02-image-processing/filtering/demo.py
 python 02-image-processing/edge-detection/demo.py
 python 02-image-processing/thresholding/demo.py
-python 02-image-processing/morphological-operations/demo.py
-python 02-image-processing/image-transformation/demo.py
-python 02-image-processing/image-restoration/demo.py
-
-# Section 03 — OpenCV (provide your own files where required)
 python 03-opencv/feature-detection/demo.py
-python 03-opencv/feature-matching/demo.py image_a.jpg image_b.jpg
-python 03-opencv/camera-calibration/calibrate.py path/to/checkerboard_images/
-python 03-opencv/optical-flow/demo.py path/to/video.mp4
-
-# Section 04 — classical computer vision
 python 04-classical-computer-vision/harris-corner/demo.py
-python 04-classical-computer-vision/surf/demo.py
-python 04-classical-computer-vision/image-segmentation/demo.py
-
-# Tests
-pytest
+python 04-classical-computer-vision/hog/demo.py
 ```
 
-## Research standards
+### Sections 05–08: Machine Learning, Deep Learning and Detection
 
-Record dataset version, preprocessing, split strategy, random seeds, hardware, package versions, hyperparameters and metrics. Avoid data leakage; use patient-independent splits for medical datasets. Do not present synthetic demo outputs as benchmark results.
+```bash
+python 05-machine-learning-for-cv/classification/demo.py
+python 05-machine-learning-for-cv/dimensionality-reduction/demo.py
+python 06-deep-learning-for-cv/mlp-classification/demo.py
+python 06-deep-learning-for-cv/training-pipeline/demo.py
+python 07-cnn-architectures/resnet/demo.py
+python 07-cnn-architectures/mobilenet/demo.py
+python 08-object-detection/anchors-iou/demo.py
+python 08-object-detection/evaluation-nms/demo.py
+```
 
-## Data and model weights
+### Sections 09–12: Segmentation, Transformers, Medical Imaging and Video
 
-Datasets and large pretrained weights are not committed. Follow dataset licenses and access rules. Store local data outside version control.
+```bash
+python 09-image-segmentation/metrics/demo.py
+python 09-image-segmentation/unet/demo.py
+python 10-vision-transformers/patch-embedding/demo.py
+python 10-vision-transformers/self-attention/demo.py
+python 11-medical-image-analysis/intensity-normalization/demo.py
+python 11-medical-image-analysis/medical-metrics/demo.py
+python 12-video-computer-vision/frame-sampling/demo.py
+python 12-video-computer-vision/tracking/demo.py
+```
+
+### Sections 13–17: 3D, Generative Models and Research
+
+```bash
+python 13-3d-computer-vision/point-clouds/demo.py
+python 13-3d-computer-vision/camera-projection/demo.py
+python 13-3d-computer-vision/stereo-depth/demo.py
+python 14-generative-vision/autoencoder/demo.py
+python 14-generative-vision/vae/demo.py
+python 14-generative-vision/diffusion/demo.py
+python 15-self-supervised-and-foundation-models/contrastive-learning/demo.py
+python 15-self-supervised-and-foundation-models/embeddings/demo.py
+python 15-self-supervised-and-foundation-models/pretrained-backbones/demo.py
+python 16-research-and-experiments/reproducibility/demo.py
+python 16-research-and-experiments/bootstrap-ci/demo.py
+python 16-research-and-experiments/result-logging/demo.py
+```
+
+For the complete list of examples and topic-specific requirements, see each section's README.
+
+## Dependencies
+
+The repository uses common scientific Python and computer-vision libraries, including:
+
+| Library | Typical Use |
+|---|---|
+| NumPy | Numerical operations and image arrays |
+| Matplotlib | Visualization and plots |
+| OpenCV | Image processing, video, and geometry |
+| scikit-learn | Classical ML and evaluation |
+| SciPy | Scientific computing and medical-image metrics |
+| PyTorch | Deep learning and model implementations |
+| torchvision | Vision datasets, transforms, and pretrained models |
+| nibabel (optional) | NIfTI medical-image files |
+| pytest | Unit testing |
+
+Install optional packages only when needed. Deep-learning framework installation can depend on Python version, operating system, and CUDA compatibility.
+
+## Research and Reproducibility
+
+For experiments intended for reports or publications, document:
+
+1. Dataset name, version, license, and access date.
+2. Inclusion/exclusion criteria and preprocessing pipeline.
+3. Train/validation/test split strategy and split identifiers.
+4. Random seeds and number of independent runs.
+5. Model architecture, parameter count, and initialization.
+6. Optimizer, learning rate, scheduler, batch size, and training epochs.
+7. Hardware, software versions, runtime, and compute budget.
+8. Evaluation metrics, confidence intervals, and statistical methods.
+9. Ablation settings and baseline comparisons.
+10. Limitations, failure cases, and external validation status.
+
+Do not treat a single run as conclusive evidence. Avoid tuning on the test set. For medical datasets, split at the patient level before creating slices, patches, or derived samples.
+
+## Medical Imaging Guidelines
+
+Medical-imaging workflows require particular care:
+
+- Preserve image orientation, affine transforms, voxel spacing, and modality metadata.
+- Apply patient-independent data splits to prevent leakage.
+- Use interpolation appropriate to the data type; nearest-neighbor interpolation is generally appropriate for discrete segmentation labels.
+- Report per-class and per-region performance where relevant.
+- Consider Dice, IoU, Hausdorff distance (including HD95), sensitivity, and specificity according to the task.
+- Include uncertainty, failure analysis, and external validation where possible.
+
+Research code and retrospective benchmark results do not establish clinical validity.
+
+## Datasets and Pretrained Models
+
+Datasets and large model-weight files are not included by default. This keeps the repository lightweight and avoids redistributing content without permission.
+
+Before using a dataset or pretrained model:
+
+- Read its license and terms of use.
+- Follow its citation requirements.
+- Keep private or restricted data out of Git history.
+- Store large files outside the repository or use an appropriate data/model hosting solution.
+- Record the exact dataset and checkpoint version used in each experiment.
+
+## Current Implementation Status
+
+This repository currently provides topic notes, educational demos, research utilities, and project blueprints across 17 sections.
+
+**Important distinction:** a runnable demonstration is not necessarily a trained model or a reproduced research result. Some examples are intentionally synthetic or shape-check only. No benchmark performance should be inferred unless a specific experiment includes its dataset, protocol, trained checkpoint, and evaluation results.
+
+The codebase is being developed iteratively. Please report reproducible bugs with the command, environment, and full error message.
+
+## Contributing
+
+Contributions are welcome, including:
+
+- Clear implementations and corrections.
+- Mathematical explanations and diagrams.
+- Reproducible notebooks and experiments.
+- Unit tests and edge-case handling.
+- Paper summaries and properly attributed reproductions.
+- Improvements to documentation and project workflows.
+
+When contributing, keep examples focused, document dependencies, cite the original method or paper, and avoid unsupported performance claims.
 
 ## Disclaimer
 
-Medical-imaging code is for research and education only. It is not a clinically validated medical device and must not guide patient-care decisions.
+VisionResearch is intended for **educational and research purposes only**. It is not a clinically validated medical device. Do not use this repository as the sole basis for diagnosis, treatment, or other patient-care decisions.
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
-
-## Sections 05–08: machine learning, deep learning and detection
-
-The next four sections add runnable examples. The Section 05 examples use scikit-learn toy datasets; Sections 06–07 require PyTorch (and torchvision for transfer learning); Section 08 uses NumPy for detector geometry and post-processing concepts.
-
-```bash
-# Section 05 — machine learning for CV
-python 05-machine-learning-for-cv/feature-extraction/demo.py
-python 05-machine-learning-for-cv/dimensionality-reduction/demo.py
-python 05-machine-learning-for-cv/classification/demo.py
-python 05-machine-learning-for-cv/clustering/demo.py
-python 05-machine-learning-for-cv/model-evaluation/demo.py
-
-# Section 06 — deep learning (install PyTorch first)
-python 06-deep-learning-for-cv/backpropagation/demo.py
-python 06-deep-learning-for-cv/mlp-classification/demo.py
-python 06-deep-learning-for-cv/training-pipeline/demo.py
-python 06-deep-learning-for-cv/regularization/demo.py
-python 06-deep-learning-for-cv/transfer-learning/demo.py
-
-# Section 07 — CNN architecture shape checks (PyTorch)
-python 07-cnn-architectures/lenet/demo.py
-python 07-cnn-architectures/vgg/demo.py
-python 07-cnn-architectures/resnet/demo.py
-python 07-cnn-architectures/densenet/demo.py
-python 07-cnn-architectures/mobilenet/demo.py
-
-# Section 08 — object detection geometry and post-processing
-python 08-object-detection/anchors-iou/demo.py
-python 08-object-detection/yolo/demo.py
-python 08-object-detection/ssd/demo.py
-python 08-object-detection/faster-rcnn/demo.py
-python 08-object-detection/evaluation-nms/demo.py
-
-# Run repository tests
-pytest
-```
-
-The CNN scripts are shape-check demonstrations, not trained models. Object-detection scripts illustrate box geometry and detector concepts; they do not claim detector accuracy or replace a complete training/evaluation pipeline.
-
-## Sections 09–12: segmentation, transformers, medical imaging and video
-
-```bash
-# Section 09 — image segmentation
-python 09-image-segmentation/metrics/demo.py
-python 09-image-segmentation/thresholding/demo.py
-python 09-image-segmentation/watershed/demo.py
-python 09-image-segmentation/unet/demo.py
-python 09-image-segmentation/augmentation/demo.py
-
-# Section 10 — Vision Transformers (PyTorch)
-python 10-vision-transformers/patch-embedding/demo.py
-python 10-vision-transformers/self-attention/demo.py
-python 10-vision-transformers/vit-classifier/demo.py
-python 10-vision-transformers/positional-encoding/demo.py
-
-# Section 11 — medical image analysis
-python 11-medical-image-analysis/intensity-normalization/demo.py
-python 11-medical-image-analysis/volume-handling/demo.py
-python 11-medical-image-analysis/medical-metrics/demo.py
-python 11-medical-image-analysis/preprocessing/demo.py
-
-# Section 12 — video computer vision
-python 12-video-computer-vision/video-io/demo.py
-python 12-video-computer-vision/frame-sampling/demo.py
-python 12-video-computer-vision/optical-flow/demo.py
-python 12-video-computer-vision/tracking/demo.py
-
-# Repository tests
-pytest
-```
-
-The U-Net and ViT examples require PyTorch. The NIfTI reader optionally requires nibabel (`pip install nibabel`). Medical and segmentation examples are educational, not clinically validated.
-
-
-## Sections 13–17: 3D vision, generative models and research projects
-
-```bash
-# Section 13 — 3D computer vision (NumPy)
-python 13-3d-computer-vision/point-clouds/demo.py
-python 13-3d-computer-vision/voxelization/demo.py
-python 13-3d-computer-vision/camera-projection/demo.py
-python 13-3d-computer-vision/stereo-depth/demo.py
-python 13-3d-computer-vision/point-cloud-metrics/demo.py
-
-# Section 14 — generative vision (PyTorch)
-python 14-generative-vision/autoencoder/demo.py
-python 14-generative-vision/vae/demo.py
-python 14-generative-vision/gan/demo.py
-python 14-generative-vision/diffusion/demo.py
-
-# Section 15 — self-supervised and foundation models (PyTorch)
-python 15-self-supervised-and-foundation-models/contrastive-learning/demo.py
-python 15-self-supervised-and-foundation-models/masked-image-modeling/demo.py
-python 15-self-supervised-and-foundation-models/embeddings/demo.py
-python 15-self-supervised-and-foundation-models/pretrained-backbones/demo.py
-
-# Section 16 — research and experiments
-python 16-research-and-experiments/reproducibility/demo.py
-python 16-research-and-experiments/metric-aggregation/demo.py
-python 16-research-and-experiments/bootstrap-ci/demo.py
-python 16-research-and-experiments/ablation-study/demo.py
-python 16-research-and-experiments/result-logging/demo.py
-
-# Section 17 — end-to-end project blueprints
-# See 17-projects/README.md and individual project READMEs.
-
-# Run all repository tests
-pytest
-```
-
-Sections 13–16 demos are educational examples; they do not claim benchmark performance. Section 17 contains project blueprints and evaluation checklists rather than pretrained, production-ready systems. PyTorch examples require a compatible PyTorch installation. The pretrained ResNet demo may download weights on first run.
+This project is distributed under the **MIT License**. See [LICENSE](LICENSE) for details.
