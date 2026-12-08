@@ -15,7 +15,7 @@ def main():
     tokens=torch.zeros(2,16,64)
     positions=sinusoidal_positions(tokens.shape[1],tokens.shape[2])
     print("Position matrix:",tuple(positions.shape))
-    print("Position-enriched tokens:",tuple(tokens+positions.unsqueeze(0).shape if False else tokens.shape))
+    print("Position-enriched tokens:",tuple((tokens+positions.unsqueeze(0)).shape))
     print("First two positions differ:",not torch.allclose(positions[0],positions[1]))
 
 if __name__=="__main__": main()
