@@ -134,3 +134,42 @@ Medical-imaging code is for research and education only. It is not a clinically 
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+## Sections 05–08: machine learning, deep learning and detection
+
+The next four sections add runnable examples. The Section 05 examples use scikit-learn toy datasets; Sections 06–07 require PyTorch (and torchvision for transfer learning); Section 08 uses NumPy for detector geometry and post-processing concepts.
+
+```bash
+# Section 05 — machine learning for CV
+python 05-machine-learning-for-cv/feature-extraction/demo.py
+python 05-machine-learning-for-cv/dimensionality-reduction/demo.py
+python 05-machine-learning-for-cv/classification/demo.py
+python 05-machine-learning-for-cv/clustering/demo.py
+python 05-machine-learning-for-cv/model-evaluation/demo.py
+
+# Section 06 — deep learning (install PyTorch first)
+python 06-deep-learning-for-cv/backpropagation/demo.py
+python 06-deep-learning-for-cv/mlp-classification/demo.py
+python 06-deep-learning-for-cv/training-pipeline/demo.py
+python 06-deep-learning-for-cv/regularization/demo.py
+python 06-deep-learning-for-cv/transfer-learning/demo.py
+
+# Section 07 — CNN architecture shape checks (PyTorch)
+python 07-cnn-architectures/lenet/demo.py
+python 07-cnn-architectures/vgg/demo.py
+python 07-cnn-architectures/resnet/demo.py
+python 07-cnn-architectures/densenet/demo.py
+python 07-cnn-architectures/mobilenet/demo.py
+
+# Section 08 — object detection geometry and post-processing
+python 08-object-detection/anchors-iou/demo.py
+python 08-object-detection/yolo/demo.py
+python 08-object-detection/ssd/demo.py
+python 08-object-detection/faster-rcnn/demo.py
+python 08-object-detection/evaluation-nms/demo.py
+
+# Run repository tests
+pytest
+```
+
+The CNN scripts are shape-check demonstrations, not trained models. Object-detection scripts illustrate box geometry and detector concepts; they do not claim detector accuracy or replace a complete training/evaluation pipeline.
