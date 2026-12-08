@@ -207,3 +207,42 @@ pytest
 ```
 
 The U-Net and ViT examples require PyTorch. The NIfTI reader optionally requires nibabel (`pip install nibabel`). Medical and segmentation examples are educational, not clinically validated.
+
+
+## Sections 13–17: 3D vision, generative models and research projects
+
+```bash
+# Section 13 — 3D computer vision (NumPy)
+python 13-3d-computer-vision/point-clouds/demo.py
+python 13-3d-computer-vision/voxelization/demo.py
+python 13-3d-computer-vision/camera-projection/demo.py
+python 13-3d-computer-vision/stereo-depth/demo.py
+python 13-3d-computer-vision/point-cloud-metrics/demo.py
+
+# Section 14 — generative vision (PyTorch)
+python 14-generative-vision/autoencoder/demo.py
+python 14-generative-vision/vae/demo.py
+python 14-generative-vision/gan/demo.py
+python 14-generative-vision/diffusion/demo.py
+
+# Section 15 — self-supervised and foundation models (PyTorch)
+python 15-self-supervised-and-foundation-models/contrastive-learning/demo.py
+python 15-self-supervised-and-foundation-models/masked-image-modeling/demo.py
+python 15-self-supervised-and-foundation-models/embeddings/demo.py
+python 15-self-supervised-and-foundation-models/pretrained-backbones/demo.py
+
+# Section 16 — research and experiments
+python 16-research-and-experiments/reproducibility/demo.py
+python 16-research-and-experiments/metric-aggregation/demo.py
+python 16-research-and-experiments/bootstrap-ci/demo.py
+python 16-research-and-experiments/ablation-study/demo.py
+python 16-research-and-experiments/result-logging/demo.py
+
+# Section 17 — end-to-end project blueprints
+# See 17-projects/README.md and individual project READMEs.
+
+# Run all repository tests
+pytest
+```
+
+Sections 13–16 demos are educational examples; they do not claim benchmark performance. Section 17 contains project blueprints and evaluation checklists rather than pretrained, production-ready systems. PyTorch examples require a compatible PyTorch installation. The pretrained ResNet demo may download weights on first run.
