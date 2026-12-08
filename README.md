@@ -173,3 +173,37 @@ pytest
 ```
 
 The CNN scripts are shape-check demonstrations, not trained models. Object-detection scripts illustrate box geometry and detector concepts; they do not claim detector accuracy or replace a complete training/evaluation pipeline.
+
+## Sections 09–12: segmentation, transformers, medical imaging and video
+
+```bash
+# Section 09 — image segmentation
+python 09-image-segmentation/metrics/demo.py
+python 09-image-segmentation/thresholding/demo.py
+python 09-image-segmentation/watershed/demo.py
+python 09-image-segmentation/unet/demo.py
+python 09-image-segmentation/augmentation/demo.py
+
+# Section 10 — Vision Transformers (PyTorch)
+python 10-vision-transformers/patch-embedding/demo.py
+python 10-vision-transformers/self-attention/demo.py
+python 10-vision-transformers/vit-classifier/demo.py
+python 10-vision-transformers/positional-encoding/demo.py
+
+# Section 11 — medical image analysis
+python 11-medical-image-analysis/intensity-normalization/demo.py
+python 11-medical-image-analysis/volume-handling/demo.py
+python 11-medical-image-analysis/medical-metrics/demo.py
+python 11-medical-image-analysis/preprocessing/demo.py
+
+# Section 12 — video computer vision
+python 12-video-computer-vision/video-io/demo.py
+python 12-video-computer-vision/frame-sampling/demo.py
+python 12-video-computer-vision/optical-flow/demo.py
+python 12-video-computer-vision/tracking/demo.py
+
+# Repository tests
+pytest
+```
+
+The U-Net and ViT examples require PyTorch. The NIfTI reader optionally requires nibabel (`pip install nibabel`). Medical and segmentation examples are educational, not clinically validated.
