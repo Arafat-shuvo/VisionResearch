@@ -82,40 +82,55 @@ Medical-imaging code in this repository is for research and educational purposes
 
 Issues, reproducible bug reports, literature notes, benchmarks, and well-documented implementations are welcome. Include citations for methods reproduced from papers and clearly distinguish reproduced results from original experiments.
 
-## Sections 01–04: runnable classical vision labs
+## Sections 01–04: runnable foundations
 
-The first four sections now include runnable Python, NumPy, Matplotlib, Pillow, and OpenCV examples.
+The first four sections include concept notes and runnable examples. Synthetic demonstrations require no external data; scripts marked with an image/video argument require your own input file.
 
 ```bash
-# Section 01 — Python and image arrays
-python 01-python-for-computer-vision/numpy/array_operations.py
-python 01-python-for-computer-vision/matplotlib/plot_image_histogram.py path/to/image.jpg
-python 01-python-for-computer-vision/image-processing/basic_image_ops.py path/to/image.jpg
+# Install the core dependencies
+pip install -r requirements.txt
 
-# Section 02 — Image processing
-python 02-image-processing/image-representation/image_representation.py path/to/image.jpg
-python 02-image-processing/filtering/filtering.py path/to/image.jpg
-python 02-image-processing/edge-detection/edge_detection.py path/to/image.jpg
-python 02-image-processing/thresholding/thresholding.py path/to/image.jpg
-python 02-image-processing/morphological-operations/morphology.py path/to/image.jpg
+# Section 01 — Python, NumPy and visualization
+python 01-python-for-computer-vision/numpy/demo.py
+python 01-python-for-computer-vision/matplotlib/demo.py
+python 01-python-for-computer-vision/image-visualization/demo.py
 
-# Section 03 — OpenCV
-python 03-opencv/image-reading/read_image.py path/to/image.jpg
-python 03-opencv/feature-detection/detect_features.py path/to/image.jpg
-python 03-opencv/feature-matching/match_features.py image_a.jpg image_b.jpg
+# Section 02 — image processing
+python 02-image-processing/color-spaces/demo.py
+python 02-image-processing/filtering/demo.py
+python 02-image-processing/edge-detection/demo.py
+python 02-image-processing/thresholding/demo.py
+python 02-image-processing/morphological-operations/demo.py
+python 02-image-processing/image-transformation/demo.py
+python 02-image-processing/image-restoration/demo.py
 
-# Section 04 — Classical computer vision
-python 04-classical-computer-vision/harris-corner/harris_corner.py path/to/image.jpg
-python 04-classical-computer-vision/sift/sift.py path/to/image.jpg
-python 04-classical-computer-vision/hog/hog.py path/to/image.jpg
+# Section 03 — OpenCV (provide your own files where required)
+python 03-opencv/feature-detection/demo.py
+python 03-opencv/feature-matching/demo.py image_a.jpg image_b.jpg
+python 03-opencv/camera-calibration/calibrate.py path/to/checkerboard_images/
+python 03-opencv/optical-flow/demo.py path/to/video.mp4
+
+# Section 04 — classical computer vision
+python 04-classical-computer-vision/harris-corner/demo.py
+python 04-classical-computer-vision/surf/demo.py
+python 04-classical-computer-vision/image-segmentation/demo.py
 
 # Tests
 pytest
 ```
 
-Most scripts that require an image accept its path as a positional argument. OpenCV display scripts need a graphical desktop session; on headless machines, use an appropriate OpenCV headless build and adapt the display calls to save outputs instead. Read each section README for method assumptions and additional commands.
+## Research standards
 
+Record dataset version, preprocessing, split strategy, random seeds, hardware, package versions, hyperparameters and metrics. Avoid data leakage; use patient-independent splits for medical datasets. Do not present synthetic demo outputs as benchmark results.
+
+## Data and model weights
+
+Datasets and large pretrained weights are not committed. Follow dataset licenses and access rules. Store local data outside version control.
+
+## Disclaimer
+
+Medical-imaging code is for research and education only. It is not a clinically validated medical device and must not guide patient-care decisions.
 
 ## License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE).
+MIT License. See [LICENSE](LICENSE).
