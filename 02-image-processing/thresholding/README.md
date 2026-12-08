@@ -1,3 +1,3 @@
 # Thresholding
 
-Global thresholding assigns pixels using one intensity threshold. Otsu's method estimates a threshold by minimizing within-class variance. Adaptive thresholding computes local thresholds and can handle uneven illumination. Thresholds should be evaluated on representative images.
+Global thresholding uses one intensity cutoff. Otsu estimates a threshold by minimizing within-class variance. Adaptive thresholding computes local cutoffs and can handle uneven illumination. Evaluate thresholds on representative images.
