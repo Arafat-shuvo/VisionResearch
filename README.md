@@ -82,6 +82,40 @@ Medical-imaging code in this repository is for research and educational purposes
 
 Issues, reproducible bug reports, literature notes, benchmarks, and well-documented implementations are welcome. Include citations for methods reproduced from papers and clearly distinguish reproduced results from original experiments.
 
+## Sections 01–04: runnable classical vision labs
+
+The first four sections now include runnable Python, NumPy, Matplotlib, Pillow, and OpenCV examples.
+
+```bash
+# Section 01 — Python and image arrays
+python 01-python-for-computer-vision/numpy/array_operations.py
+python 01-python-for-computer-vision/matplotlib/plot_image_histogram.py path/to/image.jpg
+python 01-python-for-computer-vision/image-processing/basic_image_ops.py path/to/image.jpg
+
+# Section 02 — Image processing
+python 02-image-processing/image-representation/image_representation.py path/to/image.jpg
+python 02-image-processing/filtering/filtering.py path/to/image.jpg
+python 02-image-processing/edge-detection/edge_detection.py path/to/image.jpg
+python 02-image-processing/thresholding/thresholding.py path/to/image.jpg
+python 02-image-processing/morphological-operations/morphology.py path/to/image.jpg
+
+# Section 03 — OpenCV
+python 03-opencv/image-reading/read_image.py path/to/image.jpg
+python 03-opencv/feature-detection/detect_features.py path/to/image.jpg
+python 03-opencv/feature-matching/match_features.py image_a.jpg image_b.jpg
+
+# Section 04 — Classical computer vision
+python 04-classical-computer-vision/harris-corner/harris_corner.py path/to/image.jpg
+python 04-classical-computer-vision/sift/sift.py path/to/image.jpg
+python 04-classical-computer-vision/hog/hog.py path/to/image.jpg
+
+# Tests
+pytest
+```
+
+Most scripts that require an image accept its path as a positional argument. OpenCV display scripts need a graphical desktop session; on headless machines, use an appropriate OpenCV headless build and adapt the display calls to save outputs instead. Read each section README for method assumptions and additional commands.
+
+
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE).
