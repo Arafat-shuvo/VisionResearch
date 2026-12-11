@@ -302,7 +302,7 @@ Contributions are welcome, including:
 - Clear implementations and corrections.
 - Mathematical explanations and diagrams.
 - Reproducible notebooks and experiments.
-- Unit tests and edge-case handling
+- Unit tests and edge-case handling.
 - Paper summaries and properly attributed reproductions.
 - Improvements to documentation and project workflows.
 
