@@ -304,7 +304,7 @@ Contributions are welcome, including:
 - Reproducible notebooks and experiments.
 - Unit tests and edge-case handling.
 - Paper summaries and properly attributed reproductions.
-- Improvements to documentation and project workflows.
+- Improvements to documentation and project workflows
 
 When contributing, keep examples focused, document dependencies, cite the original method or paper, and avoid unsupported performance claims.
 
